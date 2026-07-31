@@ -69,19 +69,47 @@ def load_documents(docs_dir):
 
 
 def chunk_text(text, source_name):
-    """Split text into overlapping chunks, tagged with their source file."""
+    """Split text into overlapping chunks, tagged with their source file.
+
+    Breaks at sentence boundaries near the target chunk size instead of
+    cutting mid-sentence, so extractive-mode passages read cleanly.
+    """
     text = text.strip()
     if not text:
         return []
 
     chunks = []
     start = 0
-    while start < len(text):
+    text_len = len(text)
+
+    while start < text_len:
         end = start + CHUNK_SIZE
+
+        if end < text_len:
+            # Look for the last sentence-ending punctuation within a
+            # reasonable window before `end`, so we don't cut mid-sentence.
+            search_start = max(start, end - 150)
+            boundary = -1
+            for punct in (". ", "! ", "? ", "\n\n"):
+                pos = text.rfind(punct, search_start, end)
+                if pos > boundary:
+                    boundary = pos + len(punct.rstrip())
+            if boundary > start:
+                end = boundary
+
         chunk = text[start:end].strip()
         if chunk:
             chunks.append((chunk, source_name))
-        start += CHUNK_SIZE - CHUNK_OVERLAP
+
+        next_start = end - CHUNK_OVERLAP
+        if next_start <= start:
+            next_start = end
+        elif next_start < text_len and not text[next_start - 1].isspace():
+            # Avoid starting mid-word: advance to the next space, within a small window.
+            space_pos = text.find(" ", next_start, next_start + 30)
+            if space_pos != -1:
+                next_start = space_pos + 1
+        start = next_start
 
     return chunks
 
