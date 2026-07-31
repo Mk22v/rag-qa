@@ -1,0 +1,9 @@
+Machine learning is a subset of artificial intelligence that enables systems to learn patterns from data rather than being explicitly programmed. It is broadly divided into supervised learning, unsupervised learning, and reinforcement learning.
+
+In supervised learning, models are trained on labeled data. Common algorithms include linear regression for predicting continuous values, and classification algorithms like logistic regression, decision trees, and k-nearest neighbors (k-NN) for predicting categories.
+
+Unsupervised learning works with unlabeled data to discover hidden patterns, such as clustering algorithms like k-means, which group similar data points together.
+
+Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval with text generation. Instead of relying solely on a language model's internal knowledge, a RAG system retrieves relevant documents or passages from an external knowledge base and uses them as context to generate more accurate, grounded answers. This reduces hallucination and allows models to answer questions about information they were never trained on.
+
+Vector embeddings represent text as numerical vectors in a high-dimensional space, where semantically similar text ends up closer together. Cosine similarity is a common metric used to measure how similar two vectors are, and is widely used in search and retrieval systems.
