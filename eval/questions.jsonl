@@ -1,0 +1,27 @@
+{"id":"Q01","split":"diagnostic","question":"Who created Python?","evidence":[{"source":"python_basics.txt","start":117,"end":133,"quote":"Guido van Rossum"}]}
+{"id":"Q02","split":"diagnostic","question":"What is RAG?","evidence":[{"source":"machine_learning_basics.txt","start":679,"end":715,"quote":"Retrieval-Augmented Generation (RAG)"},{"source":"machine_learning_basics.txt","start":736,"end":787,"quote":"combines information retrieval with text generation"}]}
+{"id":"Q03","split":"diagnostic","question":"What's the difference between supervised and unsupervised learning?","evidence":[{"source":"machine_learning_basics.txt","start":281,"end":304,"quote":"trained on labeled data"},{"source":"machine_learning_basics.txt","start":537,"end":562,"quote":"works with unlabeled data"}]}
+{"id":"Q04","split":"diagnostic","question":"When was Python first released?","evidence":[{"source":"python_basics.txt","start":156,"end":160,"quote":"1991"}]}
+{"id":"Q05","split":"diagnostic","question":"What does Python use to define code blocks?","evidence":[{"source":"python_basics.txt","start":661,"end":694,"quote":"indentation to define code blocks"}]}
+{"id":"Q06","split":"diagnostic","question":"Which Python frameworks are used for web development?","evidence":[{"source":"python_basics.txt","start":821,"end":837,"quote":"Django and Flask"}]}
+{"id":"Q07","split":"diagnostic","question":"What does the interpreter infer from the assigned value?","evidence":[{"source":"python_basics.txt","start":604,"end":619,"quote":"infers the type"}]}
+{"id":"Q08","split":"diagnostic","question":"Which regression algorithm predicts continuous values?","evidence":[{"source":"machine_learning_basics.txt","start":332,"end":349,"quote":"linear regression"}]}
+{"id":"Q09","split":"diagnostic","question":"What metric measures how similar two vectors are?","evidence":[{"source":"machine_learning_basics.txt","start":1265,"end":1282,"quote":"Cosine similarity"}]}
+{"id":"Q10","split":"diagnostic","question":"How does RAG reduce hallucination?","evidence":[{"source":"machine_learning_basics.txt","start":870,"end":910,"quote":"retrieves relevant documents or passages"},{"source":"machine_learning_basics.txt","start":995,"end":1011,"quote":"grounded answers"}]}
+{"id":"Q11","split":"diagnostic","question":"Which method uses examples without labels?","evidence":[{"source":"machine_learning_basics.txt","start":515,"end":562,"quote":"Unsupervised learning works with unlabeled data"}]}
+{"id":"Q12","split":"diagnostic","question":"Which method divides untagged examples into groups?","evidence":[{"source":"machine_learning_basics.txt","start":600,"end":634,"quote":"clustering algorithms like k-means"}]}
+{"id":"Q13","split":"diagnostic","question":"How do I install Python on Windows?","evidence":[]}
+{"id":"Q14","split":"diagnostic","question":"How much does a Python developer earn?","evidence":[]}
+{"id":"Q15","split":"diagnostic","question":"How much GPU memory does RAG require?","evidence":[]}
+{"id":"Q16","split":"diagnostic","question":"Who invented machine learning?","evidence":[]}
+{"id":"Q17","split":"diagnostic","question":"What is the capital of France?","evidence":[]}
+{"id":"Q18","split":"diagnostic","question":"What is the boiling point of water?","evidence":[]}
+{"id":"Q19","split":"held-out","question":"How many requests does the release checklist require in staging?","evidence":[{"source":"serving_notes.txt","start":95,"end":107,"quote":"120 requests"}]}
+{"id":"Q20","split":"held-out","question":"Who owns the quarantine queue?","evidence":[{"source":"serving_notes.txt","start":324,"end":341,"quote":"incident reviewer"}]}
+{"id":"Q21","split":"held-out","question":"How many reviewers handle disputed answers?","evidence":[{"source":"evaluation_notes.txt","start":114,"end":127,"quote":"two reviewers"}]}
+{"id":"Q22","split":"held-out","question":"Where do reviewers report citation errors?","evidence":[{"source":"evaluation_notes.txt","start":342,"end":357,"quote":"evaluation lead"}]}
+{"id":"Q23","split":"held-out","question":"What units are used to time a search?","evidence":[{"source":"evaluation_notes.txt","start":288,"end":300,"quote":"milliseconds"}]}
+{"id":"Q24","split":"held-out","question":"What should be checked if the inference service returns errors?","evidence":[{"source":"serving_notes.txt","start":236,"end":258,"quote":"check the input schema"}]}
+{"id":"Q25","split":"held-out","question":"What is the name of the incident reviewer?","evidence":[]}
+{"id":"Q26","split":"held-out","question":"Who wrote the evaluation tooling?","evidence":[]}
+{"id":"Q27","split":"held-out","question":"Which database stores the rejected requests?","evidence":[]}

@@ -1,0 +1,3 @@
+The retrieval team reviews a separate set of labeled questions at each release. The evaluation checklist requires two reviewers for disputed answers. Tooling is written in Python.
+
+Deployment is blocked if the system cannot show a source for an answer. The team measures query latency in milliseconds. Reviewers report citation errors to the evaluation lead.

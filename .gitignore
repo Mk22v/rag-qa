@@ -2,3 +2,11 @@ __pycache__/
 *.pyc
 .env
 venv/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.streamlit/secrets.toml
+.coverage
+.DS_Store
+# Use this directory for private source documents
+private-docs/

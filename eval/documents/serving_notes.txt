@@ -1,0 +1,3 @@
+The demo uses Python for an inference service. The release checklist requires a staging run of 120 requests before deployment. Each deployment should record the Python version and the server name.
+
+When a model starts returning errors, check the input schema. The service writes rejected requests to a quarantine queue. The incident reviewer owns that queue.
